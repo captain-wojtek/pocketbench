@@ -1,0 +1,57 @@
+dependencies:
+  esp-idf-lib/sh1106:
+    dependencies: []
+    source:
+      path: /home/sudharshan/Documents/power_supply_module/managed_components/esp-idf-lib__sh1106
+      type: local
+    version: 1.0.0
+  espressif/esp_lvgl_port:
+    dependencies: []
+    source:
+      path: /home/sudharshan/Documents/power_supply_module/managed_components/espressif__esp_lvgl_port
+      type: local
+    version: 2.9.2
+  idf:
+    source:
+      type: idf
+    version: 5.5.1
+  lvgl/lvgl:
+    component_hash: 7d82410747bbfb319531449749e940f440f8414f041f9eaba13f0d1dd7f58cdd
+    dependencies:
+    - name: espressif/freetype
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: idf_version >=5.5 && $CONFIG{LV_USE_FREETYPE} == True
+      version: ^2.14.3
+    - name: espressif/libjpeg-turbo
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: idf_version >=5.5 && $CONFIG{LV_USE_LIBJPEG_TURBO} == True
+      version: ^3.1.1
+    - name: espressif/libpng
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: idf_version >=5.5 && $CONFIG{LV_USE_LIBPNG} == True
+      version: ^1.6.58
+    - name: espressif/lz4
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: idf_version >=5.5 && $CONFIG{LV_USE_LZ4} == True && $CONFIG{LV_USE_LZ4_INTERNAL}
+          == False
+      version: ^1.10.0
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 9.6.0~1
+direct_dependencies:
+- esp-idf-lib/sh1106
+- espressif/esp_lvgl_port
+- idf
+- lvgl/lvgl
+manifest_hash: 1733b62fd6f36c01769284ea990feb0878c4a49cfcfb15c5ed074eaede89e869
+target: esp32c3
+version: 2.0.0

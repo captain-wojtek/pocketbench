@@ -1,0 +1,4 @@
+dependencies:
+  lvgl/lvgl: "^9"
+  espressif/esp_lvgl_port: "^2"
+  esp-idf-lib/sh1106: "^1"
