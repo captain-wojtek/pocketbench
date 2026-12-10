@@ -9,8 +9,8 @@ extern "C" {
 #endif
 
 /* ================= WHICH DISPLAYS ARE ON THIS BOARD ================= */
-#define DISPLAY_ENABLE_ST7789   0
-#define DISPLAY_ENABLE_SH1106   1
+#define DISPLAY_ENABLE_ST7789   1
+#define DISPLAY_ENABLE_SH1106   0
 
 /* ================= ST7789 (own SPI bus, own pins) =================== */
 #define TFT_SPI_HOST        SPI2_HOST
